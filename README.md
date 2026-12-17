@@ -5,6 +5,6 @@
 **All solutions are in C++.**
 
 ## Organizational Structure
-Each problem folder includes the .cpp file, the compiled binary, as well a .txt file that explains how to solve the problem.
+Each problem folder includes the .cpp file, the compiled binary, as well a .md file that explains how to approach and solve the problem.
 
 
