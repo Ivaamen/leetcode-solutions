@@ -1,0 +1,6 @@
+This is essentially a two pointers problem where you have to understand the fact that when something is a palindrome, 
+it means that the characters on the left and the characters to the right are equal to each other. The two pointers 
+i and j point outward from the center of the word. 
+
+When you understand that it expands from the center you must consider two cases, where one is an even center and one is 
+an odd center. With an odd center, consider i as the center of the word.
