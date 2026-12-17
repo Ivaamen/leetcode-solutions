@@ -27,7 +27,7 @@ int main(){
     int target {9};
     std::vector<int> nums = {1,2,3,4,5,6,7,3};
     std::cout << solution.twoSum(nums, target);
-   
+    
 
     
 }
