@@ -12,7 +12,6 @@ class Solution{
                 k += s[i]; 
             }
             if (!(k.empty()) && (k[k.length()-1] == ' ')){k.pop_back();}
-            cout << k << "\n\n\n\n\n";
             k = ' ' + k;
             int m = k.length() - 1;
             for (int i = m; i >=0; i--){
